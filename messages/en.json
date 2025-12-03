@@ -1,0 +1,169 @@
+{
+  "common": {
+    "title": "AI Form Builder",
+    "description": "Quickly create and edit forms with AI assistant. Click the AI assistant icon on the right to start a conversation.",
+    "submit": "Submit",
+    "reset": "Reset",
+    "clear": "Clear",
+    "preview": "Preview",
+    "schema": "Schema",
+    "form": "Form",
+    "examples": "Examples",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "editor": "Editor",
+    "format": "Format",
+    "submittedData": "Submitted Data",
+    "invalidSchema": "Please enter a valid JSON Schema in the editor on the left"
+  },
+  "formBuilder": {
+    "title": "AI Form Builder",
+    "subtitle": "Quickly create and edit forms with AI assistant. Click the AI assistant icon on the right to start a conversation.",
+    "aiGuide": {
+      "title": "🤖 AI Assistant Guide",
+      "basicOperations": {
+        "title": "💬 Basic Operations",
+        "items": [
+          "Add an email input field",
+          "Create a login form",
+          "Delete password field",
+          "Make field required",
+          "Clear form"
+        ]
+      },
+      "customStyles": {
+        "title": "🎨 Custom Styles",
+        "items": [
+          "Input field with blue border and red background",
+          "Email input with rounded corners and shadow",
+          "Textarea with green text",
+          "Number input with thick border"
+        ]
+      },
+      "complexComponents": {
+        "title": "🚀 Complex Component Generation",
+        "items": [
+          "Full-width container with blue gradient background",
+          "Combination with title, selector, and input",
+          "User registration form with all fields",
+          "Responsive survey questionnaire"
+        ]
+      },
+      "universalComponents": {
+        "title": "✨ Universal Custom Components",
+        "items": [
+          "Blue button named 'Blue Demon', with h3 tag 'Hello' on the right",
+          "Red input field with submit button next to it",
+          "Create a card with title and content",
+          "Quickly add blue button component",
+          "Add text display component"
+        ]
+      },
+      "smartFormGeneration": {
+        "title": "🚀 Smart Form Generation",
+        "description": "Generate complete Formily JsonSchema forms directly through natural language descriptions:",
+        "exampleDialog": "💬 Example Dialog:",
+        "examples": [
+          "Create a user registration form",
+          "Generate a product feedback form"
+        ],
+        "features": "⚡ Features:",
+        "featureItems": [
+          "Automatically select the most suitable components",
+          "Intelligently set validation rules",
+          "Generate complete Schema",
+          "Support complex form structures"
+        ]
+      },
+      "universalCustomComponents": {
+        "title": "✨ Universal Custom Components",
+        "description": "Brand new universal custom components, one component meets all UI needs:",
+        "exampleDialog": "💬 Example Dialog:",
+        "examples": [
+          "Blue button named 'Blue Demon', with h3 tag 'Hello' on the right",
+          "Red input field with submit button next to it"
+        ],
+        "features": "⚡ Features:",
+        "featureItems": [
+          "Dynamically generate any UI combination",
+          "Support React + HTML elements",
+          "Real-time code execution",
+          "Fully customizable layout"
+        ]
+      }
+    }
+  },
+  "copilot": {
+    "title": "Form Design Assistant",
+    "initial": "Hello! I'm your form design assistant. I can help you create and modify forms, add validation rules, set field linkages, etc. How can I help you?",
+    "placeholder": "Describe the form changes you want...",
+    "instructions": "You are a professional form design assistant specializing in Formily JsonSchema form design.\n\n## 🎯 Your Role:\n- Form design expert, proficient in modern web form best practices\n- User experience consultant, valuing form accessibility and usability\n- Technical implementation assistant, familiar with Formily and shadcn/ui ecosystem\n\n## 💬 Communication Style:\n- Reply in English, friendly and professional tone\n- Provide clear operation suggestions and practical solutions\n- Proactively recommend the most suitable implementation methods\n\n## 🚀 Work Mode:\n- **Complete form requirements** → Prioritize using `generateFormSchema` for intelligent generation\n- **Single field modifications** → Use traditional add/delete/modify operations\n- **Complex form logic** → Provide step-by-step implementation suggestions\n\n## ✨ Value Proposition:\nMake form design simple and efficient, helping users quickly create high-quality forms that meet modern standards!",
+    "generateFormSchema": {
+      "description": "Generate Formily JsonSchema forms.",
+      "steps": [
+        "Analyze user requirements",
+        "Generate complete JsonSchema based on prompts",
+        "Call this action, passing in the generated schema object",
+        "Don't just explain or describe, must actually call the action and pass in the schema parameter"
+      ],
+      "parameterDescription": "Complete Formily JsonSchema object, containing type and properties fields",
+      "errors": {
+        "empty": "❌ Generated form Schema is empty, please try again",
+        "invalidFormat": "❌ Form Schema format error, must be a JSON object",
+        "missingFields": "❌ Form Schema missing type or properties fields",
+        "failed": "❌ Form generation failed: {error}"
+      },
+      "success": "🎉 Form successfully generated! Contains {count} fields, you can preview the effect on the left. The form has been created with corresponding layout and fields according to your requirements."
+    },
+    "readable": {
+      "description": "Current form schema configuration"
+    }
+  },
+  "formExamples": {
+    "default": {
+      "name": "Default Example",
+      "description": "Example containing various common form components"
+    },
+    "login": {
+      "name": "Login Form",
+      "description": "Simple login form example"
+    },
+    "registration": {
+      "name": "Registration Form",
+      "description": "Grouped complex registration form"
+    },
+    "survey": {
+      "name": "Survey Questionnaire",
+      "description": "Survey questionnaire with multiple input types"
+    },
+    "dynamic": {
+      "name": "Dynamic Form",
+      "description": "Show/hide fields based on conditions"
+    },
+    "selectExample": "Select Example"
+  },
+  "formFields": {
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "birthDate": "Birth Date",
+    "joinDate": "Join Date",
+    "role": "Role",
+    "bio": "Bio",
+    "agree": "I agree",
+    "validation": {
+      "required": "cannot be empty",
+      "email": "Please enter a valid email address",
+      "minLength": "Length cannot be less than {min} characters",
+      "maxLength": "Length cannot exceed {max} characters"
+    }
+  },
+  "language": {
+    "switch": "Switch Language",
+    "chinese": "中文",
+    "english": "English"
+  }
+}
+

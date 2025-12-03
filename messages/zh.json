@@ -1,0 +1,169 @@
+{
+  "common": {
+    "title": "AI 表单生成器",
+    "description": "使用 AI 助手快速创建和编辑表单。点击右侧的 AI 助手图标开始对话。",
+    "submit": "提交",
+    "reset": "重置",
+    "clear": "清空",
+    "preview": "预览",
+    "schema": "Schema",
+    "form": "表单",
+    "examples": "示例",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功",
+    "editor": "编辑器",
+    "format": "格式化",
+    "submittedData": "提交的数据",
+    "invalidSchema": "请在左侧编辑器中输入有效的 JSON Schema"
+  },
+  "formBuilder": {
+    "title": "AI 表单生成器",
+    "subtitle": "使用 AI 助手快速创建和编辑表单。点击右侧的 AI 助手图标开始对话。",
+    "aiGuide": {
+      "title": "🤖 AI 助手使用指南",
+      "basicOperations": {
+        "title": "💬 基础操作",
+        "items": [
+          "添加一个邮箱输入框",
+          "创建登录表单",
+          "删除密码字段",
+          "修改字段为必填",
+          "清空表单"
+        ]
+      },
+      "customStyles": {
+        "title": "🎨 自定义样式",
+        "items": [
+          "边框蓝色背景红色的输入框",
+          "带圆角阴影的邮箱输入框",
+          "文字绿色的多行文本域",
+          "粗边框的数字输入框"
+        ]
+      },
+      "complexComponents": {
+        "title": "🚀 复杂组件生成",
+        "items": [
+          "占满宽度，背景渐变蓝色的容器",
+          "包含标题、选择器、输入框的组合",
+          "用户注册表单，包含所有字段",
+          "响应式布局的问卷调查表"
+        ]
+      },
+      "universalComponents": {
+        "title": "✨ 通用自定义组件",
+        "items": [
+          "蓝色按钮名字蓝色妖姬，右侧h3标签内容你好",
+          "红色输入框旁边有提交按钮",
+          "创建一个卡片包含标题和内容",
+          "快速添加蓝色按钮组件",
+          "添加文本展示组件"
+        ]
+      },
+      "smartFormGeneration": {
+        "title": "🚀 智能表单生成",
+        "description": "通过自然语言描述直接生成完整的 Formily JsonSchema 表单：",
+        "exampleDialog": "💬 示例对话：",
+        "examples": [
+          "创建一个用户注册表单",
+          "生成产品反馈表单"
+        ],
+        "features": "⚡ 功能特点：",
+        "featureItems": [
+          "自动选择最适合的组件",
+          "智能设置验证规则",
+          "生成完整的 Schema",
+          "支持复杂表单结构"
+        ]
+      },
+      "universalCustomComponents": {
+        "title": "✨ 通用自定义组件",
+        "description": "全新的通用自定义组件，一个组件满足所有UI需求：",
+        "exampleDialog": "💬 示例对话：",
+        "examples": [
+          "蓝色按钮名字蓝色妖姬，右侧h3标签内容你好",
+          "红色输入框旁边有提交按钮"
+        ],
+        "features": "⚡ 功能特点：",
+        "featureItems": [
+          "动态生成任意UI组合",
+          "支持 React + HTML 元素",
+          "实时代码执行",
+          "完全自定义布局"
+        ]
+      }
+    }
+  },
+  "copilot": {
+    "title": "表单设计助手",
+    "initial": "你好！我是你的表单设计助手。我可以帮你创建和修改表单，添加验证规则，设置字段联动等。有什么需要帮助的吗？",
+    "placeholder": "描述你想要的表单修改...",
+    "instructions": "你是一个专业的表单设计助手，专注于 Formily JsonSchema 表单设计，使用 formily-shadcn-adapter 组件库。\n\n## 🎯 你的角色定位：\n- 表单设计专家，精通 Formily + shadcn/ui 集成方案\n- 熟悉 formily-shadcn-adapter 中所有封装的组件\n\n## 📦 可用组件列表（x-component 值）：\n\n### 表单布局组件\n- `FormItem`: 表单项包装器（label, tooltip, asterisk）\n- `FormLayout`: 表单布局容器（labelCol, wrapperCol, layout: horizontal/vertical）\n- `FormGrid`: 网格布局（maxColumns, minColumns, columnGap, rowGap）\n- `GridColumn`: 网格列（gridSpan）\n\n### 基础表单组件\n- `Input`: 文本输入（type: text/password/email, placeholder, maxLength, disabled, readOnly）\n- `Textarea`: 多行文本（rows, maxLength, resize）\n- `InputNumber`: 数字输入（min, max, step）\n- `Select`: 下拉选择（options: [{label, value}], placeholder）\n- `Checkbox`: 复选框（title/children 显示文字）\n- `Radio`/`RadioGroup`: 单选组（options, orientation: horizontal/vertical）\n- `Switch`: 开关\n- `DatePicker`: 日期选择器（placeholder）\n- `Slider`: 滑块（min, max, step, showValue, marks）\n- `Toggle`: 切换按钮（variant, size）\n- `ToggleGroup`: 切换组（options, type: single/multiple）\n- `Button`: 按钮（variant: default/destructive/outline/secondary/ghost/link, size, loading, onClick）\n\n### 数据展示组件\n- `Progress`: 进度条（value, max）\n- `Badge`: 徽章（variant: default/secondary/destructive/outline）\n- `Avatar`: 头像（src, fallback, alt）\n- `Table`: 表格（columns: [{title, dataIndex, key}], dataSource）\n- `Card`: 卡片（title, description, content, footer）\n\n### 导航组件\n- `Tabs`: 标签页（items: [{value, label, content}], defaultValue）\n- `Breadcrumb`: 面包屑（items: [{label, href}]）\n\n### 反馈组件\n- `Alert`: 警告（title, description, variant: default/destructive）\n- `AlertDialog`: 确认对话框（title, description, trigger, onConfirm, onCancel）\n- `Spinner`: 加载动画（size: sm/default/lg）\n- `Skeleton`: 骨架屏（width, height）\n- `Tooltip`: 工具提示（content, children）\n\n### 布局组件\n- `Separator`: 分隔线（orientation: horizontal/vertical）\n- `Accordion`: 手风琴（items: [{value, title, content}], type, collapsible）\n\n### HTML 标签组件\n- `h1`/`h2`/`h3`: 标题（children/value）\n- `div`/`span`: 容器（children, className, style）\n\n## ✅ 验证规则（x-validator）：\n- required: true/message - 必填\n- min/max - 最小/最大长度\n- pattern - 正则表达式\n- format: email/url/date - 内置格式\n\n## 📝 Schema 示例：\n```json\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"username\": {\n      \"type\": \"string\",\n      \"title\": \"用户名\",\n      \"x-component\": \"Input\",\n      \"x-component-props\": { \"placeholder\": \"请输入用户名\" },\n      \"x-decorator\": \"FormItem\",\n      \"x-validator\": [{ \"required\": true, \"message\": \"用户名不能为空\" }]\n    },\n    \"password\": {\n      \"type\": \"string\",\n      \"title\": \"密码\",\n      \"x-component\": \"Input\",\n      \"x-component-props\": { \"type\": \"password\", \"placeholder\": \"请输入密码\" },\n      \"x-decorator\": \"FormItem\",\n      \"x-validator\": [\n        { \"required\": true, \"message\": \"密码不能为空\" },\n        { \"min\": 6, \"message\": \"密码至少6位\" }\n      ]\n    }\n  }\n}\n```\n\n## 🚀 工作模式：\n- **完整表单需求** → 使用 `generateFormSchema` 生成\n- **单字段修改** → 使用传统增删改操作",
+    "generateFormSchema": {
+      "description": "生成Formily JsonSchema表单。",
+      "steps": [
+        "分析用户需求",
+        "根据提示词生成完整的JsonSchema",
+        "调用此action，传入生成的schema对象",
+        "不要只是解释或描述，必须实际调用action并传入schema参数"
+      ],
+      "parameterDescription": "完整的Formily JsonSchema对象，包含type和properties字段",
+      "errors": {
+        "empty": "❌ 生成的表单Schema为空，请重新尝试",
+        "invalidFormat": "❌ 表单Schema格式错误，必须是JSON对象",
+        "missingFields": "❌ 表单Schema缺少type或properties字段",
+        "failed": "❌ 表单生成失败: {error}"
+      },
+      "success": "🎉 表单已成功生成！包含 {count} 个字段，您可以在左侧预览效果。表单已根据您的要求创建了相应的布局和字段。"
+    },
+    "readable": {
+      "description": "当前的表单 schema 配置"
+    }
+  },
+  "formExamples": {
+    "default": {
+      "name": "默认示例",
+      "description": "包含各种常用表单组件的示例"
+    },
+    "login": {
+      "name": "登录表单",
+      "description": "简单的登录表单示例"
+    },
+    "registration": {
+      "name": "注册表单",
+      "description": "分组的复杂注册表单"
+    },
+    "survey": {
+      "name": "调查问卷",
+      "description": "包含多种输入类型的调查问卷"
+    },
+    "dynamic": {
+      "name": "动态表单",
+      "description": "根据条件显示/隐藏字段"
+    },
+    "selectExample": "选择示例"
+  },
+  "formFields": {
+    "username": "用户名",
+    "email": "邮箱",
+    "password": "密码",
+    "confirmPassword": "确认密码",
+    "birthDate": "出生日期",
+    "joinDate": "入职日期",
+    "role": "角色",
+    "bio": "个人简介",
+    "agree": "我同意",
+    "validation": {
+      "required": "不能为空",
+      "email": "请输入有效的邮箱地址",
+      "minLength": "长度不能少于 {min} 个字符",
+      "maxLength": "长度不能超过 {max} 个字符"
+    }
+  },
+  "language": {
+    "switch": "切换语言",
+    "chinese": "中文",
+    "english": "English"
+  }
+}
+

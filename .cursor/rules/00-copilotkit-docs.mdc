@@ -1,0 +1,20 @@
+---
+description: CopilotKit Documentation - Complete CopilotKit framework documentation for AI assistance
+alwaysApply: false
+---
+
+# CopilotKit Documentation
+
+For ANY question about CopilotKit, use the comprehensive documentation available at:
+@https://docs.copilotkit.ai/llms-full.txt
+
+This contains the complete CopilotKit documentation including:
+- API references and hooks (useCopilotChat, useCopilotAction, etc.)
+- Component library documentation (CopilotKit, CopilotChat, etc.)
+- Integration guides and examples
+- Best practices and patterns
+- Troubleshooting and FAQs
+
+Always reference this documentation when working with CopilotKit to provide accurate, up-to-date information.
+
+When installing dependencies for front-end projects, it is recommended to use pnpm first.
